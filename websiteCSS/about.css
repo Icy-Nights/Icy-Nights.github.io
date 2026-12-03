@@ -1,8 +1,10 @@
 .aboutMe {
-    background-color: #111827;
-    background-image: none;
-    padding-top: 40px;
-    padding-bottom: 40px;
+    background-image: url('https://i.pinimg.com/originals/27/0a/a9/270aa9c6ad9c9bbca3b4ae2844381fa5.gif');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding-top: 180px;
+    padding-bottom: 180px;
     font-size: 50px;
     font-weight: bold;
     color: white;
