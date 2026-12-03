@@ -1,7 +1,9 @@
-/* Keep navigation as a normal, always-visible row; no hamburger or dropdown. */
+/* Return the shared header to its original always-visible layout, with the red three-line mark. */
 .nav-main { align-items: center; }
-.nav-header { flex: 0 0 auto; }
+.nav-header { flex: 0 0 auto; align-items: center; }
 .nav-header img { max-width: 220px; max-height: 54px; }
+.menu-mark { display: inline-flex; width: 25px; flex-direction: column; gap: 4px; margin-left: 12px; }
+.menu-mark i { display: block; width: 22px; height: 3px; border-radius: 2px; background: #e94949; }
 .nav-main > .menu { display: flex; flex: 0 1 auto; align-items: center; flex-direction: row; justify-content: flex-end; gap: 8px; margin: 0; padding: 0; }
 .nav-main > .menu a { width: auto; }
 .work-jump-nav {
@@ -12,11 +14,11 @@
   gap: 10px;
   margin: 22px auto 34px;
   padding: 0;
-  background: transparent;
+  background: #0d1117;
   box-shadow: none;
   color: #f06a6a;
 }
-.work-jump-nav p { margin: 0 6px 0 0; font-weight: 600; }
+.work-jump-nav p { margin: 0 6px 0 0; color: #f06a6a; font-weight: 600; }
 .work-jump-nav a {
   display: inline-flex;
   min-height: 40px;
@@ -27,6 +29,7 @@
   background: #0d1117;
   color: #f06a6a;
   font-weight: 600;
+  text-decoration: none;
   transition: background-color .2s ease, color .2s ease;
 }
 .work-jump-nav a:hover, .work-jump-nav a:focus-visible { background: #161b22; color: #ff9a9a; }
@@ -39,8 +42,9 @@
 .aboutMeInfo { width: min(900px, calc(100% - 40px)); }
 .aboutMeInfo p { margin: 0; }
 @media (max-width: 700px) {
-  .nav-main { align-items: center; flex-direction: row; flex-wrap: wrap; }
-  .nav-main > .menu { width: auto; flex-wrap: wrap; gap: 2px; padding-top: 0; }
+  .nav-main { width: calc(100% - 30px); min-height: 68px; align-items: center; flex-direction: row; flex-wrap: wrap; gap: 12px; padding: 10px 0; }
+  .nav-header { width: auto; min-height: 46px; }
+  .nav-main > .menu { width: 100%; flex: 1 1 100%; flex-wrap: wrap; justify-content: flex-start; gap: 2px; padding-top: 0; }
   .nav-main > .menu a { padding: .5rem .55rem; font-size: .86rem; }
   .work-jump-nav { width: calc(100% - 30px); }
   .work-jump-nav p { flex-basis: 100%; }
