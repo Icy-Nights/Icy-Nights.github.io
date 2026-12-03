@@ -1,0 +1,59 @@
+/* Consistent red hamburger navigation for the home and secondary pages. */
+.nav-main { position: relative; flex-wrap: wrap; }
+.nav-header { flex: 1 1 auto; }
+.menu-toggle {
+  display: flex;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 0;
+  border: 1px solid rgba(233, 73, 73, .35);
+  border-radius: 7px;
+  background: transparent;
+  cursor: pointer;
+}
+.menu-toggle span { display: block; width: 19px; height: 2px; border-radius: 2px; background: #e94949; }
+.nav-main > .menu { display: none; flex: 0 0 100%; align-items: stretch; flex-direction: column; padding: 8px 0 14px; }
+.nav-main > .menu.is-open { display: flex; }
+.nav-main > .menu a { width: 100%; }
+.work-jump-nav {
+  display: flex;
+  width: min(1170px, calc(100% - 40px));
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: 22px auto 34px;
+  color: #c9d1d9;
+}
+.work-jump-nav p { margin: 0 6px 0 0; font-weight: 600; }
+.work-jump-nav a {
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+  padding: 7px 14px;
+  border: 1px solid rgba(233, 73, 73, .55);
+  border-radius: 7px;
+  color: #f3a0a0;
+  font-weight: 600;
+  transition: background-color .2s ease, color .2s ease;
+}
+.work-jump-nav a:hover, .work-jump-nav a:focus-visible { background: #e94949; color: #fff; }
+#experience, #projects-research, #publications { scroll-margin-top: 20px; }
+.publication-card { grid-template-columns: minmax(240px, 1.5fr) minmax(150px, .75fr); }
+.education-section { margin-top: 42px; }
+.education-section .education { padding-top: 100px; padding-bottom: 100px; }
+.education-section .schools { gap: 24px; padding: 32px 20px; }
+.education-section .schoolName { font-size: clamp(1.5rem, 3vw, 2.2rem); }
+.education-section .schoolInfo { font-size: 1.05rem; }
+.aboutMeInfo { width: min(900px, calc(100% - 40px)); }
+.aboutMeInfo p { margin: 0; }
+@media (max-width: 700px) {
+  .work-jump-nav { width: calc(100% - 30px); }
+  .work-jump-nav p { flex-basis: 100%; }
+  .publication-card { grid-template-columns: 1fr; }
+  .education-section .schools { grid-template-columns: 1fr; }
+}

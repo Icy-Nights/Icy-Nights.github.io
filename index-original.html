@@ -2,67 +2,111 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Parth's Website Home</title>
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
-      integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w=="
-      crossorigin="anonymous"
-    />
+    <title>Parth Raval | Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
     <link rel="stylesheet" href="projectWebsite.css" />
+    <link rel="stylesheet" href="websiteCSS/navigation.css" />
   </head>
   <body data-page="home">
-    <nav>
+    <nav aria-label="Main navigation">
       <div class="nav-main">
         <div class="nav-header">
-          <img src="nameLogo.png" alt="logo" />
+          <a href="index.html" aria-label="Parth Raval home"><img src="nameLogo.png" alt="Parth Raval" /></a>
+          <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-menu">
+            <span></span><span></span><span></span>
+          </button>
         </div>
-        <ul class="menu">
-          <li><a href="projectWebsite.html">Home</a></li>
+        <ul class="menu" id="primary-menu">
+          <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About</a></li>
-          <li><a href="edu.html">Education</a></li>
           <li><a href="exp.html">Resume/CV</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </div>
     </nav>
+
     <div class="home"><div class="homeText"><p>My Work</p></div></div>
-    <div class="header1" class="firstheader1"><p><b>EXPERIANCE</b></p></div>
-    <div class="project-box">
-      <div class="title">
-        <p><u>NASA L'SPACE Mission Concept Academy</u></p>
-        <p>&#183;Virtual NASA workforce preparation academy dedicated to</p>
-        <p>teaching space mission concept formulation through science,</p>
-        <p>engineering, programmatic, and teaming skills.</p>
-        <p>&#183;Led the design of a spacecraft to carry out the mission’s</p>
-        <p>science objectives, specifically the development of the Electrical</p>
-        <p>Power subsystem, ultimatly submitting a PDR final document.</p>
-        <p>&#183;Professionally presented power system design.</p>
+    <nav class="work-jump-nav" aria-label="Jump to portfolio sections">
+      <p>Check out my:</p>
+      <a href="#projects-research">Projects &amp; Research</a>
+      <a href="#experience">Experience</a>
+      <a href="#publications">Publications</a>
+    </nav>
+
+    <section id="experience" aria-labelledby="experience-heading">
+      <div class="header1 firstheader1"><p id="experience-heading"><b>EXPERIENCE</b></p></div>
+      <article class="project-box">
+        <div class="title">
+          <p><u>NASA L'SPACE Mission Concept Academy</u></p>
+          <p>· Virtual NASA workforce preparation academy dedicated to teaching space mission concept formulation through science, engineering, programmatic, and teaming skills.</p>
+          <p>· Led the design of a spacecraft to carry out the mission’s science objectives, specifically developing the Electrical Power subsystem and submitting a PDR final document.</p>
+          <p>· Professionally presented the power system design.</p>
+        </div>
+        <div class="skills">
+          <div><p><u>What is it?</u></p><p>· <a href="https://www.lspace.asu.edu/">Their Website</a></p></div>
+          <div><p><u>Certificate</u></p><p>· Coming Soon!</p></div>
+        </div>
+        <div class="codeDemo"><div><p><u>Final Product</u></p><p>· Coming Soon!</p></div></div>
+        <div class="pic"><img class="thumbnailPic" src="ImagesWeb/L'Space.png" alt="L'SPACE project" /></div>
+      </article>
+      <article class="project-box">
+        <div class="title">
+          <p><u>The Institute Data Science Internship</u></p>
+          <p>· Utilized the U.S. Census Database to create five tables containing a variety of data, such as demographics.</p>
+        </div>
+        <div class="skills"><div><p><u>What is it?</u></p><p>· <a href="https://www.institutepa.org/">Their Website</a></p></div></div>
+        <div class="codeDemo"><div><p><u>Listed Name</u></p><p>· <a href="internList.pdf">Link</a></p></div></div>
+        <div class="pic"><img class="thumbnailPic" src="ImagesWeb/instituteScreenshot.png" alt="Institute data science internship" /></div>
+      </article>
+    </section>
+
+    <section id="projects-research" aria-labelledby="projects-research-heading">
+      <div class="header1"><p id="projects-research-heading"><b>PROJECTS &amp; RESEARCH</b></p></div>
+      <article class="project-box">
+        <div class="title">
+          <p><u>NEBDHub &amp; NSDC Transportation Data Science Project (TDSP)</u></p>
+          <p>· Created data-driven recommendations for NYC drivers by analyzing transportation data.</p>
+        </div>
+        <div class="skills">
+          <div><p><u>Languages</u></p><p>· Python</p></div>
+          <div><p><u>Certificate</u></p><p>· <a href="Files/Parth TSDP Certificate of DSP Completion - 2025-08-07.pdf">Link</a></p></div>
+        </div>
+        <div class="codeDemo">
+          <div><p><u>Poster</u></p><p>· <a href="Files/ParthR_TSDP_research_poster.pdf">Link to Poster</a></p></div>
+          <div><p><u>Source Code</u></p><p>· <a href="https://colab.research.google.com/drive/1knJcGWq7UXHcRjLbiJlnEcNvXHXXK5QL?usp=sharing">Link to Colab</a></p></div>
+        </div>
+        <div class="pic"><img class="thumbnailPic" src="ImagesWeb/posterScreenshot.png" alt="Transportation data science research poster" /></div>
+      </article>
+      <div class="grid">
+        <article class="project-box">
+          <div class="title"><p><u>ISS Live Dashboard Project</u></p><p>· Displays real-time telemetry data on the ISS plus additional features.</p></div>
+          <div class="skills"><div><p><u>Languages</u></p><p>· JavaScript, HTML, CSS</p></div></div>
+          <div class="codeDemo"><div><p><u>Live Project</u></p><p>· <a href="ISS project/index.html">Link</a></p></div></div>
+          <div class="pic"><img class="thumbnailPic" src="ImagesWeb/issScreenshot.png" alt="ISS dashboard project" /></div>
+        </article>
+        <article class="project-box">
+          <div class="title"><p><u>MicroMouse Capstone Project</u></p><p>· Programmed, tested, and ran a Raspberry Pi-controlled micromouse through a maze using five sensors.</p></div>
+          <div class="skills"><div><p><u>Languages</u></p><p>· Python</p></div></div>
+          <div class="codeDemo"><div><p><u>Project</u></p><p>· Coming Soon!</p></div></div>
+          <div class="pic"><img class="thumbnailPic" src="ImagesWeb/micromouseScreenshot.png" alt="MicroMouse project" /></div>
+        </article>
+        <article class="project-box">
+          <div class="title"><p><u>YouTube Clone Project</u></p><p>· A YouTube clone that displays my favourite videos.</p></div>
+          <div class="skills"><div><p><u>Languages</u></p><p>· JavaScript, HTML, CSS</p></div></div>
+          <div class="codeDemo"><div><p><u>Live Project</u></p><p>· <a href="websiteHTML/amazon.html">Link</a></p></div></div>
+          <div class="pic"><img class="thumbnailPic" src="ImagesWeb/ytScreenshot.png" alt="Website project screenshot" /></div>
+        </article>
       </div>
-      <div class="skills"><div><p><u>What is it?</u></p><p>&#183; <a href="https://www.lspace.asu.edu/">Their Website</a></p></div><div><p><u>Certificate</u></p><p>&#183; Coming Soon!</p></div></div>
-      <div class="codeDemo"><div><p><u>Final Product</u></p><p>&#183; <a href="">Link Preliminary Document Review</a></p><p>&#183; Coming Soon!</p></div><div><p><u>Final Product Feedback</u></p><p>&#183; Coming Soon!</p></div></div>
-      <div class="pic"><img class="thumbnailPic" src="ImagesWeb/L'Space.png" height="170" width="303" alt="L'SPACE project" /></div>
-    </div>
-    <div class="project-box">
-      <div class="title"><p><u>The Institute Data Science Intership</u></p><p>&#183;Utilized the U.S. Census Database to create five tables containing</p><p>a variety of data, such as demographics</p></div>
-      <div class="skills"><div><p><u>What is it?</u></p><p>&#183; <a href="https://www.institutepa.org/">Their Website</a></p></div></div>
-      <div class="codeDemo"><div><p><u>Listed Name</u></p><p>&#183; <a href="internList.pdf">Link</a></p></div></div>
-      <div class="pic"><img class="thumbnailPic" src="ImagesWeb/instituteScreenshot.png" height="170" width="303" alt="Institute data science internship" /></div>
-    </div>
-    <div class="header1"><p><b>RESEARCH</b></p></div>
-    <div class="project-box">
-      <div class="title"><p><u>NEBDHub &amp; NSDC Transportation Data</u></p><p><u>Science Project (TDSP)</u></p><p>&#183;Created data-driven recommendations</p><p>for NYC drivers by analyzing transportation data.</p></div>
-      <div class="skills"><div><p><u>Languages</u></p><p>&#183; Python</p></div><div><p><u>Certificate</u></p><p>&#183; <a href="Files/Parth TSDP Certificate of DSP Completion - 2025-08-07.pdf">Link</a></p></div></div>
-      <div class="codeDemo"><div><p><u>Poster</u></p><p>&#183; <a href="Files/ParthR_TSDP_research_poster.pdf">Link to Poster</a></p></div><div><p><u>Source Code</u></p><p>&#183; <a href="https://colab.research.google.com/drive/1knJcGWq7UXHcRjLbiJlnEcNvXHXXK5QL?usp=sharing">Link to Colab</a></p></div></div>
-      <div class="pic"><img class="thumbnailPic" src="ImagesWeb/posterScreenshot.png" height="170" width="303" alt="Transportation data science research poster" /></div>
-    </div>
-    <div class="header1"><p><b>PROJECTS</b></p></div>
-    <div class="grid">
-      <div class="project-box"><div class="title"><p><u>ISS Live Dashboard Project</u></p><p>&#183;Displays real-time telemetry data on ISS plus additional features.</p></div><div class="skills"><div><p><u>Languages</u></p><p>&#183; JavaScript, HTML, CSS</p></div></div><div class="codeDemo"><div><p><u>Live Project</u></p><p>&#183; <a href="ISS project/index.html">Link</a></p></div></div><div class="pic"><img class="thumbnailPic" src="ImagesWeb/issScreenshot.png" height="170" width="303" alt="ISS dashboard project" /></div></div>
-      <div class="project-box"><div class="title"><p><u>MicroMouse Capstone Project</u></p><p>&#183;Programmed, tested, and ran a Raspberry Pi-controlled micromouse through a maze using five sensors.</p></div><div class="skills"><div><p><u>Languages</u></p><p>&#183; Python</p></div></div><div class="codeDemo"><div><p><u>Project</u></p><p>&#183; Coming Soon!</p></div></div><div class="pic"><img class="thumbnailPic" src="ImagesWeb/micromouseScreenshot.png" height="170" width="303" alt="MicroMouse project" /></div></div>
-      <div class="project-box"><div class="title"><p><u>YouTube Clone Project</u></p><p>&#183;A YouTube clone that displays my favourite videos.</p></div><div class="skills"><div><p><u>Languages</u></p><p>&#183; JavaScript, HTML, CSS</p></div></div><div class="codeDemo"><div><p><u>Live Project</u></p><p>&#183; <a href="websiteHTML/amazon.html">Link</a></p></div></div><div class="pic"><img class="thumbnailPic" src="ImagesWeb/ytScreenshot.png" height="170" width="303" alt="YouTube clone project" /></div></div>
-    </div>
+    </section>
+
+    <section id="publications" aria-labelledby="publications-heading">
+      <div class="header1"><p id="publications-heading"><b>PUBLICATIONS</b></p></div>
+      <article class="project-box publication-card">
+        <div class="title"><p><u>Transportation Data Science Project (TDSP) Research Poster</u></p><p>Research poster presenting data-driven recommendations for NYC drivers based on transportation data.</p></div>
+        <div class="codeDemo"><div><p><u>Poster</u></p><p>· <a href="Files/ParthR_TSDP_research_poster.pdf">View the research poster</a></p></div></div>
+      </article>
+    </section>
+    <script src="portfolio.js"></script>
   </body>
 </html>
