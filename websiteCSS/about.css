@@ -1,32 +1,17 @@
 .aboutMe {
-    background-image: url('https://i.pinimg.com/originals/27/0a/a9/270aa9c6ad9c9bbca3b4ae2844381fa5.gif');
+    background-color: #111827;
+    background-image: none;
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
-    padding-top: 180px;
-    padding-bottom: 180px;
+    padding-top: 40px;
+    padding-bottom: 40px;
     font-size: 50px;
     font-weight: bold;
     color: white;
 }
 
-.aboutMeText {
-    padding-left: 25px;
-}
-
-.aboutMePhotoAndInfo {
-    text-align: center;
-}
-
-.aboutMeInfo {
-    border: 2px solid #333;
-    padding: 15px;
-    border-radius: 10px;
-    width: fit-content;
-    margin: 20px auto;
-    text-align: center;
-}
-
-.myPhoto {
-    margin-top: 15px;
-}
+.aboutMeText { padding-left: 25px; }
+.aboutMePhotoAndInfo { text-align: center; }
+.aboutMeInfo { border: 2px solid #333; padding: 15px; border-radius: 10px; width: fit-content; margin: 20px auto; text-align: center; }
+.myPhoto { margin-top: 15px; }

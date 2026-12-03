@@ -1,44 +1,15 @@
-/* Shared header and consistent home-page section links. */
+/* Shared navigation and homepage section styles. */
 .nav-main { align-items: center; }
 .nav-header { flex: 0 0 auto; align-items: center; }
 .nav-header img { max-width: 220px; max-height: 54px; }
-.menu-mark { display: inline-flex; width: 25px; flex-direction: column; gap: 4px; margin-left: 12px; }
-.menu-mark i { display: block; width: 22px; height: 3px; border-radius: 2px; background: #e94949; }
 .nav-main > .menu { display: flex; flex: 0 1 auto; align-items: center; flex-direction: row; justify-content: flex-end; gap: 8px; margin: 0; padding: 0; }
 .nav-main > .menu a { width: auto; }
-.work-jump-nav {
-  display: flex;
-  width: min(1170px, calc(100% - 40px));
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 10px;
-  margin: 22px auto 34px;
-  padding: 0;
-  background: #0d1117;
-  box-shadow: none;
-}
-.work-jump-nav p {
-  margin: 0 6px 0 0;
-  color: #fff;
-  font-weight: 700;
-  text-decoration: underline;
-  text-underline-offset: 4px;
-}
-.work-jump-nav a {
-  display: inline-flex;
-  min-height: 40px;
-  align-items: center;
-  padding: 7px 14px;
-  border: 1px solid rgba(46, 204, 113, .75);
-  border-radius: 7px;
-  background: #0d1117;
-  color: #f06a6a;
-  font-weight: 600;
-  text-decoration: none;
-  transition: background-color .2s ease, color .2s ease;
-}
+.work-jump-nav { display: flex; width: min(1170px, calc(100% - 40px)); flex-wrap: wrap; align-items: center; gap: 10px; margin: 22px auto 34px; padding: 0; background: #0d1117; box-shadow: none; }
+.work-jump-nav p { margin: 0 6px 0 0; color: #fff; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+.work-jump-nav a { display: inline-flex; min-height: 40px; align-items: center; padding: 7px 14px; border: 1px solid rgba(46, 204, 113, .75); border-radius: 7px; background: #0d1117; color: #f06a6a; font-weight: 600; text-decoration: none; transition: background-color .2s ease, color .2s ease; }
 .work-jump-nav a:hover, .work-jump-nav a:focus-visible { background: #161b22; color: #ff9a9a; }
 #experience, #projects-research, #publications { scroll-margin-top: 20px; }
+#publications { padding-bottom: 64px; }
 .publication-card { grid-template-columns: minmax(240px, 1.5fr) minmax(150px, .75fr); }
 .education-section { margin-top: 0; }
 .education-section .schools { gap: 24px; padding: 32px 20px; }
@@ -46,13 +17,4 @@
 .education-section .schoolInfo { font-size: 1.05rem; }
 .aboutMeInfo { width: min(900px, calc(100% - 40px)); }
 .aboutMeInfo p { margin: 0; }
-@media (max-width: 700px) {
-  .nav-main { width: calc(100% - 30px); min-height: 68px; align-items: center; flex-direction: row; flex-wrap: wrap; gap: 12px; padding: 10px 0; }
-  .nav-header { width: auto; min-height: 46px; }
-  .nav-main > .menu { width: 100%; flex: 1 1 100%; flex-wrap: wrap; justify-content: flex-start; gap: 2px; padding-top: 0; }
-  .nav-main > .menu a { padding: .5rem .55rem; font-size: .86rem; }
-  .work-jump-nav { width: calc(100% - 30px); }
-  .work-jump-nav p { flex-basis: 100%; }
-  .publication-card { grid-template-columns: 1fr; }
-  .education-section .schools { grid-template-columns: 1fr; }
-}
+@media (max-width: 700px) { .nav-main { width: calc(100% - 30px); min-height: 68px; align-items: center; flex-direction: row; flex-wrap: wrap; gap: 12px; padding: 10px 0; } .nav-header { width: auto; min-height: 46px; } .nav-main > .menu { width: 100%; flex: 1 1 100%; flex-wrap: wrap; justify-content: flex-start; gap: 2px; padding-top: 0; } .nav-main > .menu a { padding: .5rem .55rem; font-size: .86rem; } .work-jump-nav { width: calc(100% - 30px); } .work-jump-nav p { flex-basis: 100%; } .publication-card { grid-template-columns: 1fr; } .education-section .schools { grid-template-columns: 1fr; } }
