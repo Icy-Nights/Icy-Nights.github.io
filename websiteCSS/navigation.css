@@ -34,6 +34,7 @@
 }
 .work-jump-nav a:hover, .work-jump-nav a:focus-visible { background: #161b22; color: #ff9a9a; }
 #experience, #projects-research, #publications { scroll-margin-top: 20px; }
+#publications { padding-bottom: 64px; }
 .publication-card { grid-template-columns: minmax(240px, 1.5fr) minmax(150px, .75fr); }
 .education-section { margin-top: 0; }
 .education-section .schools { gap: 24px; padding: 32px 20px; }
